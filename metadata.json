@@ -1,0 +1,5 @@
+{
+  "name": "数字求和消除 (SumStack)",
+  "description": "一款策略性数学益智游戏，通过求和消除方块，防止堆叠触顶。",
+  "requestFramePermissions": []
+}
